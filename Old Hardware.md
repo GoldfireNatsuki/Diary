@@ -1,7 +1,8 @@
+# Old Hardware
  <div align="center">
   <img src="assets/acer_21.jpg" alt="Acer" width="600" />
 </div>
- This entry was made to help users with older computers and operating systems get the most out of under powered or ageing hardware and find various use cases for differing devices.
+ This repository was made to help users with older computers and operating systems get the most out of under powered or ageing hardware and find various use cases for differing devices.
 ## Hardware Identification
 ---
 Understanding your hardware is a crucial step in your ability to find out what your computer is capable of the core components that are the most important for majority of users are:
