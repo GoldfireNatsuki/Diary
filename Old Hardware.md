@@ -3,7 +3,7 @@
  <div align="center">
   <img src="assets/acer_21.jpg" alt="Acer" width="600" />
 </div>
- This repository was made to help users with older computers and operating systems get the most out of under powered or ageing hardware and find various use cases for differing devices.
+ This repository was made to help users with older desktop computers, operating systems and other devices find the most value out of under powered or ageing hardware in various different user functionalities. 
  
 ## Hardware Identification
 ---
