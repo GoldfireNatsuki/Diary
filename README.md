@@ -7,4 +7,4 @@ This is my personal diary of thoughts I would like to share with you all! I hope
 
 "The greatest thing we can do to help somebody is to let them know that they are loved and capable of loving" ~ Fred Rogers ♡
 
-* ## [Old Hardware](https://github.com/GoldfireNatsuki/Diary/blob/main/entries/Under-powered%20Hardware.md)
+* ## [Underpowered-Hardware](https://github.com/GoldfireNatsuki/Diary/blob/main/entries/Under-powered%20Hardware.md)

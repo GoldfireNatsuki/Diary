@@ -35,4 +35,4 @@ A fundamental question a user has when using any desktop operating system is "Wh
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tux.svg/1280px-Tux.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" alt="Tux" width="200" />
 </div>
 
-One of the 3 major desktop operating systems for consumers worldwide and has had a big reputation for it's user freedom but you may be asking what makes Linux worth using for the Use Cases.
+One of the 3 major desktop operating systems for consumers worldwide and has had a big reputation for it's user freedom but you may be asking what makes Linux worth using for the use cases listed in the "User Identification" Section
