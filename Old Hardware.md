@@ -1,4 +1,5 @@
 # Old Hardware
+---
  <div align="center">
   <img src="assets/acer_21.jpg" alt="Acer" width="600" />
 </div>
