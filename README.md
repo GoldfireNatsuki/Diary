@@ -1,5 +1,5 @@
 # Diary
-## Hello!! ♡ (>ᴗ•)
+## Hello my name is Natsuki!! ♡ (>ᴗ•)
 ---
 <div align="center">
   <img src="assets/touhou_34.jpg" alt="Touhou" width="600" />
