@@ -26,7 +26,7 @@ A fundamental question a user has when using any desktop operating system is "Wh
 * 3D/CAD Design 
 * Audio Producers (DAWs)
 * Content Creators (Streaming, Recording, Photography)
-* Digital Artists 
+* Digital Artists (Drawing & Painting Software)
 
 
 ## Linux  
